@@ -1,33 +1,51 @@
 # Inequality and Economic Outcomes
 
-## Project overview
+**Desigualdade e resultados econômicos**
 
-Proposed study of inequality and economic performance.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
+
+---
+
+## English
+
+> **Project status:** Provisional scope reconstructed from repository name · confirmation required.
+
+### Research or development question
 
 How are distributional measures associated with economic outcomes?
 
-## Objectives and proposed methodology
+### Proposed analytical approach
 
 Compare harmonized inequality and growth indicators with sensitivity to country selection.
 
-## Data and evidence
+### Evidence and reproducibility
 
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
 
-## Repository structure
+### Authorship and reuse
 
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. This description records the documented scope, not a validated release.
 
-## Reproducibility and limitations
+---
 
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
+## Português
 
-## Project status
+> **Situação do projeto:** Escopo provisório reconstruído a partir do nome do repositório · requer confirmação.
 
-Proposed scope — reconstructed from the project name; subject to confirmation.
+### Pergunta de pesquisa ou desenvolvimento
 
-## Licensing
+Como medidas distributivas se associam aos resultados econômicos?
 
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+### Abordagem analítica proposta
+
+Comparar indicadores harmonizados de desigualdade e crescimento com análise de sensibilidade à seleção de países.
+
+### Evidências e reprodutibilidade
+
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
+
+### Autoria e reutilização
+
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. Esta descrição registra o escopo documentado, não uma versão validada.
